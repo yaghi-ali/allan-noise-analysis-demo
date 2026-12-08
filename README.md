@@ -1,4 +1,4 @@
-# Allan noise analysis — OptiIA Consulting
+# Allan noise analysis
 
 Analyze measurement stability versus averaging time with overlapping Allan deviation.
 
@@ -35,4 +35,4 @@ Four tests exercise exact reference cases, independent data or noise realization
 
 Scientific computing, instrumentation data analysis, image processing and Python automation.
 
-[More project examples](https://github.com/yaghi-ali) · [OptiIA Consulting](https://www.optiia-consulting.fr) · contact@optiia-consulting.fr
+[More project examples](https://github.com/yaghi-ali)
